@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "green-acres",
+    "name": "Green Acres Landscaping",
+    "trade": "landscaping",
+    "price_book": [
+      {
+        "code": "MULCH_BED",
+        "name": "Mulch install, per bed",
+        "unit": "bed",
+        "unit_price": "85.00"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "name": "Shrub trimming",
+        "unit": "shrub",
+        "unit_price": "12.00"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "name": "Debris haul-away",
+        "unit": "flat",
+        "unit_price": "75.00"
+      },
+      {
+        "code": "MOW_VISIT",
+        "name": "Lawn mowing",
+        "unit": "visit",
+        "unit_price": "55.00"
+      },
+      {
+        "code": "LEAF_CLEANUP",
+        "name": "Leaf cleanup",
+        "unit": "hour",
+        "unit_price": "60.00"
+      },
+      {
+        "code": "EDGING",
+        "name": "Bed edging",
+        "unit": "linear ft",
+        "unit_price": "2.50"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "name": "Install perennials/annuals",
+        "unit": "plant",
+        "unit_price": "18.00"
+      },
+      {
+        "code": "AERATION",
+        "name": "Core aeration",
+        "unit": "visit",
+        "unit_price": "120.00"
+      }
+    ]
+  },
+  {
+    "slug": "brightline",
+    "name": "Brightline Painting",
+    "trade": "painting",
+    "price_book": [
+      {
+        "code": "INT_WALL_SQFT",
+        "name": "Interior walls, 2 coats",
+        "unit": "sq ft",
+        "unit_price": "1.85"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "name": "Ceilings, 2 coats",
+        "unit": "sq ft",
+        "unit_price": "1.40"
+      },
+      {
+        "code": "TRIM_LF",
+        "name": "Baseboard and trim",
+        "unit": "linear ft",
+        "unit_price": "2.25"
+      },
+      {
+        "code": "DOOR",
+        "name": "Interior door, both sides",
+        "unit": "each",
+        "unit_price": "65.00"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "name": "Cabinet door refinish",
+        "unit": "each",
+        "unit_price": "45.00"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "name": "Exterior siding, 2 coats",
+        "unit": "sq ft",
+        "unit_price": "2.60"
+      },
+      {
+        "code": "PREP_HOUR",
+        "name": "Prep: patch, sand, mask, cover",
+        "unit": "hour",
+        "unit_price": "55.00"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "name": "Primer coat",
+        "unit": "sq ft",
+        "unit_price": "0.65"
+      },
+      {
+        "code": "COLOR_CONSULT",
+        "name": "Color consultation",
+        "unit": "flat",
+        "unit_price": "50.00"
+      }
+    ]
+  },
+  {
+    "slug": "flowright",
+    "name": "FlowRight Plumbing",
+    "trade": "plumbing",
+    "price_book": [
+      {
+        "code": "TRIP_FEE",
+        "name": "Service call / trip fee",
+        "unit": "flat",
+        "unit_price": "89.00"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "name": "Plumber labor",
+        "unit": "hour",
+        "unit_price": "115.00"
+      },
+      {
+        "code": "FAUCET_INSTALL",
+        "name": "Faucet install",
+        "unit": "each",
+        "unit_price": "150.00"
+      },
+      {
+        "code": "TOILET_INSTALL",
+        "name": "Toilet install",
+        "unit": "each",
+        "unit_price": "225.00"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "name": "40-gal water heater, supply and install",
+        "unit": "each",
+        "unit_price": "1150.00"
+      },
+      {
+        "code": "DRAIN_CLEAR",
+        "name": "Drain clearing",
+        "unit": "each",
+        "unit_price": "175.00"
+      },
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "name": "Garbage disposal, supply and install",
+        "unit": "each",
+        "unit_price": "260.00"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "name": "Shutoff valve replacement",
+        "unit": "each",
+        "unit_price": "95.00"
+      },
+      {
+        "code": "PARTS_KIT",
+        "name": "Supply lines, wax ring, fittings",
+        "unit": "kit",
+        "unit_price": "35.00"
+      }
+    ]
+  }
+]

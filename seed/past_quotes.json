@@ -1,0 +1,2694 @@
+[
+  {
+    "external_id": "green-acres-000",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mulch 6 beds.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "6"
+      }
+    ],
+    "total": "510.00"
+  },
+  {
+    "external_id": "green-acres-001",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Shape up the 6 hedges out front, plus plant 29 perennials.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "6"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "29"
+      }
+    ],
+    "total": "594.00"
+  },
+  {
+    "external_id": "green-acres-002",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mulch 3 beds.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "3"
+      }
+    ],
+    "total": "255.00"
+  },
+  {
+    "external_id": "green-acres-003",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 40 ft of beds, plus core aeration.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "40"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      }
+    ],
+    "total": "220.00"
+  },
+  {
+    "external_id": "green-acres-005",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Aerate the lawn and mow the lawn.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      }
+    ],
+    "total": "175.00"
+  },
+  {
+    "external_id": "green-acres-006",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Core aeration, plus mow the lawn.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      }
+    ],
+    "total": "175.00"
+  },
+  {
+    "external_id": "green-acres-007",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "A quick leaf cleanup.",
+    "lines": [
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "2"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "195.00"
+  },
+  {
+    "external_id": "green-acres-008",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Core aeration and plant 24 perennials.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "24"
+      }
+    ],
+    "total": "552.00"
+  },
+  {
+    "external_id": "green-acres-010",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Aerate the lawn.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      }
+    ],
+    "total": "120.00"
+  },
+  {
+    "external_id": "green-acres-011",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "A full day of leaf cleanup.",
+    "lines": [
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "8"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "555.00"
+  },
+  {
+    "external_id": "green-acres-012",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Put in 17 annuals. Also mow the lawn. Also shape up the 11 hedges out front.",
+    "lines": [
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "17"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "11"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "568.00"
+  },
+  {
+    "external_id": "green-acres-013",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 60 ft of beds.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "60"
+      }
+    ],
+    "total": "150.00"
+  },
+  {
+    "external_id": "green-acres-015",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Prune 4 bushes.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "4"
+      }
+    ],
+    "total": "48.00"
+  },
+  {
+    "external_id": "green-acres-016",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Cut the grass. Also mulch 7 beds, plus prune 18 bushes.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "MULCH_BED",
+        "quantity": "7"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "18"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "941.00"
+  },
+  {
+    "external_id": "green-acres-017",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mow the lawn. Also shape up the 20 hedges out front.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "20"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "370.00"
+  },
+  {
+    "external_id": "green-acres-018",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 60 ft of beds, leaf cleanup for a small yard and mow the lawn.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "60"
+      },
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "3"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "460.00"
+  },
+  {
+    "external_id": "green-acres-020",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 40 ft of beds. Also cut the grass, plus core aeration.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "40"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      }
+    ],
+    "total": "275.00"
+  },
+  {
+    "external_id": "green-acres-021",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "One mow.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      }
+    ],
+    "total": "55.00"
+  },
+  {
+    "external_id": "green-acres-022",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "A full day of leaf cleanup and mulch 10 beds.",
+    "lines": [
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "8"
+      },
+      {
+        "code": "MULCH_BED",
+        "quantity": "10"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "1405.00"
+  },
+  {
+    "external_id": "green-acres-023",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Aerate the lawn. Also put in 10 annuals.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "10"
+      }
+    ],
+    "total": "300.00"
+  },
+  {
+    "external_id": "green-acres-025",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Fresh mulch in 7 flower beds.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "7"
+      }
+    ],
+    "total": "595.00"
+  },
+  {
+    "external_id": "green-acres-026",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mulch 3 beds and trim 18 shrubs.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "3"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "18"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "546.00"
+  },
+  {
+    "external_id": "green-acres-027",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Plant 23 perennials. Also a full day of leaf cleanup.",
+    "lines": [
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "23"
+      },
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "8"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "969.00"
+  },
+  {
+    "external_id": "green-acres-028",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Prune 12 bushes, 80 feet of edging and core aeration.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "12"
+      },
+      {
+        "code": "EDGING",
+        "quantity": "80"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "539.00"
+  },
+  {
+    "external_id": "green-acres-030",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mulch 2 beds, plus aerate the lawn.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "2"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      }
+    ],
+    "total": "290.00"
+  },
+  {
+    "external_id": "green-acres-031",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "60 feet of edging.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "60"
+      }
+    ],
+    "total": "150.00"
+  },
+  {
+    "external_id": "green-acres-032",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Trim 18 shrubs, 100 feet of edging and aerate the lawn.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "18"
+      },
+      {
+        "code": "EDGING",
+        "quantity": "100"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "661.00"
+  },
+  {
+    "external_id": "green-acres-033",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "One mow, a quick leaf cleanup, plus plant 27 perennials.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "2"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "27"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "736.00"
+  },
+  {
+    "external_id": "green-acres-035",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "A full day of leaf cleanup, plus trim 17 shrubs.",
+    "lines": [
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "8"
+      },
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "17"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "759.00"
+  },
+  {
+    "external_id": "green-acres-036",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mulch 10 beds.",
+    "lines": [
+      {
+        "code": "MULCH_BED",
+        "quantity": "10"
+      }
+    ],
+    "total": "850.00"
+  },
+  {
+    "external_id": "green-acres-037",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Aerate the lawn.",
+    "lines": [
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      }
+    ],
+    "total": "120.00"
+  },
+  {
+    "external_id": "green-acres-038",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Leaf cleanup for a small yard and aerate the lawn.",
+    "lines": [
+      {
+        "code": "LEAF_CLEANUP",
+        "quantity": "3"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "375.00"
+  },
+  {
+    "external_id": "green-acres-040",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Trim 9 shrubs; aerate the lawn and cut the grass.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "9"
+      },
+      {
+        "code": "AERATION",
+        "quantity": "1"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "358.00"
+  },
+  {
+    "external_id": "green-acres-041",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 100 ft of beds.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "100"
+      }
+    ],
+    "total": "250.00"
+  },
+  {
+    "external_id": "green-acres-042",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 40 ft of beds.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "40"
+      }
+    ],
+    "total": "100.00"
+  },
+  {
+    "external_id": "green-acres-043",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 40 ft of beds.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "40"
+      }
+    ],
+    "total": "100.00"
+  },
+  {
+    "external_id": "green-acres-045",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Trim 15 shrubs, plus cut the grass.",
+    "lines": [
+      {
+        "code": "SHRUB_TRIM",
+        "quantity": "15"
+      },
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "HAUL_AWAY",
+        "quantity": "1"
+      }
+    ],
+    "total": "310.00"
+  },
+  {
+    "external_id": "green-acres-046",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "One mow. Also mulch 3 beds, plus plant 23 perennials.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "MULCH_BED",
+        "quantity": "3"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "23"
+      }
+    ],
+    "total": "724.00"
+  },
+  {
+    "external_id": "green-acres-047",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Mow the lawn, plus fresh mulch in 7 flower beds.",
+    "lines": [
+      {
+        "code": "MOW_VISIT",
+        "quantity": "1"
+      },
+      {
+        "code": "MULCH_BED",
+        "quantity": "7"
+      }
+    ],
+    "total": "650.00"
+  },
+  {
+    "external_id": "green-acres-048",
+    "business": "green-acres",
+    "trade": "landscaping",
+    "job_text": "Edge about 150 ft of beds and put in 27 annuals.",
+    "lines": [
+      {
+        "code": "EDGING",
+        "quantity": "150"
+      },
+      {
+        "code": "PLANT_INSTALL",
+        "quantity": "27"
+      }
+    ],
+    "total": "861.00"
+  },
+  {
+    "external_id": "brightline-000",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the living room walls (about 384 sq ft). Also paint 8 interior doors. Also baseboards, roughly 180 linear ft, plus exterior siding, about 1200 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "8"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "180"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1200"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "5140.40"
+  },
+  {
+    "external_id": "brightline-001",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the nursery walls (about 480 sq ft); going from a dark red to off-white; exterior siding, about 800 sq ft and need help picking colors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "800"
+      },
+      {
+        "code": "COLOR_CONSULT",
+        "quantity": "1"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "6"
+      }
+    ],
+    "total": "3660.00"
+  },
+  {
+    "external_id": "brightline-002",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the living room walls (about 416 sq ft) and do the living room ceiling too (168 sq ft).",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "168"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1169.80"
+  },
+  {
+    "external_id": "brightline-003",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the living room walls (about 352 sq ft), do the living room ceiling too (120 sq ft), paint a 14x16 living room, 8 ft ceilings, going from a dark red to off-white and baseboards, roughly 180 linear ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "832"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "120"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "832"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "180"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "2873.00"
+  },
+  {
+    "external_id": "brightline-005",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 9x10 office, 8 ft ceilings, big color change, navy to white. Also refinish 18 kitchen cabinet doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "304"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "304"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "18"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1680.00"
+  },
+  {
+    "external_id": "brightline-006",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 11x13 dining room, 8 ft ceilings. Also big color change, navy to white, plus baseboards, roughly 120 linear ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "120"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1340.00"
+  },
+  {
+    "external_id": "brightline-007",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the dining room walls (about 416 sq ft). Also do the dining room ceiling too (168 sq ft). Also paint 6 interior doors. Also exterior siding, about 1200 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "168"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "6"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1200"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "8"
+      }
+    ],
+    "total": "4954.80"
+  },
+  {
+    "external_id": "brightline-008",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 dining room, 8 ft ceilings. Also do the dining room ceiling too (224 sq ft), plus refinish 12 kitchen cabinet doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "224"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "12"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1906.60"
+  },
+  {
+    "external_id": "brightline-010",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 9x10 bedroom, 8 ft ceilings. Also repaint the living room walls (about 304 sq ft). Also do the living room ceiling too (90 sq ft). Also paint 7 interior doors. Also baseboards, roughly 60 linear ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "608"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "90"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "7"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "60"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "2005.80"
+  },
+  {
+    "external_id": "brightline-011",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 10x12 nursery, 8 ft ceilings, plus repaint the living room walls (about 480 sq ft).",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "832"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1759.20"
+  },
+  {
+    "external_id": "brightline-012",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 12x14 dining room, 8 ft ceilings, paint a 11x13 nursery, 8 ft ceilings, do the nursery ceiling too (143 sq ft), baseboards, roughly 120 linear ft, plus need help picking colors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "800"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "143"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "120"
+      },
+      {
+        "code": "COLOR_CONSULT",
+        "quantity": "1"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "2220.20"
+  },
+  {
+    "external_id": "brightline-013",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 12x14 bedroom, 8 ft ceilings. Also do the bedroom ceiling too (168 sq ft), plus paint 8 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "168"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "8"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1689.80"
+  },
+  {
+    "external_id": "brightline-015",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the nursery walls (about 416 sq ft); repaint the nursery walls (about 304 sq ft); do the nursery ceiling too (90 sq ft), plus baseboards, roughly 120 linear ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "720"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "90"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "120"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1948.00"
+  },
+  {
+    "external_id": "brightline-016",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 11x13 bedroom, 8 ft ceilings; paint a 10x12 office, 8 ft ceilings; do the office ceiling too (120 sq ft); paint 2 interior doors. Also refinish 12 kitchen cabinet doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "736"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "120"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "2"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "12"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "2419.60"
+  },
+  {
+    "external_id": "brightline-017",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Baseboards, roughly 120 linear ft and exterior siding, about 1600 sq ft.",
+    "lines": [
+      {
+        "code": "TRIM_LF",
+        "quantity": "120"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1600"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "4815.00"
+  },
+  {
+    "external_id": "brightline-018",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the bedroom walls (about 384 sq ft) and exterior siding, about 1600 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1600"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "8"
+      }
+    ],
+    "total": "5310.40"
+  },
+  {
+    "external_id": "brightline-020",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint 5 interior doors, refinish 24 kitchen cabinet doors, plus exterior siding, about 1200 sq ft.",
+    "lines": [
+      {
+        "code": "DOOR",
+        "quantity": "5"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "24"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1200"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "4800.00"
+  },
+  {
+    "external_id": "brightline-021",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 living room, 8 ft ceilings, plus paint 8 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "8"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1518.00"
+  },
+  {
+    "external_id": "brightline-022",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 12x14 bedroom, 8 ft ceilings.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "879.60"
+  },
+  {
+    "external_id": "brightline-023",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the office walls (about 416 sq ft); do the office ceiling too (168 sq ft); repaint the office walls (about 304 sq ft), plus going from a dark red to off-white.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "720"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "168"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "720"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "2255.20"
+  },
+  {
+    "external_id": "brightline-025",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 11x13 dining room, 8 ft ceilings; do the dining room ceiling too (143 sq ft); going from a dark red to off-white; paint 7 interior doors. Also exterior siding, about 800 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "143"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "384"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "7"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "800"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "6"
+      }
+    ],
+    "total": "4025.20"
+  },
+  {
+    "external_id": "brightline-026",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 10x12 living room, 8 ft ceilings, do the living room ceiling too (120 sq ft), going from a dark red to off-white, paint 2 interior doors, exterior siding, about 1200 sq ft. Also need help picking colors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "120"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "2"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1200"
+      },
+      {
+        "code": "COLOR_CONSULT",
+        "quantity": "1"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "4733.00"
+  },
+  {
+    "external_id": "brightline-027",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 dining room, 8 ft ceilings, do the dining room ceiling too (224 sq ft), big color change, navy to white, paint 2 interior doors, refinish 12 kitchen cabinet doors and exterior siding, about 1600 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "224"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "2"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "12"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1600"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "10"
+      }
+    ],
+    "total": "6893.60"
+  },
+  {
+    "external_id": "brightline-028",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Refinish 18 kitchen cabinet doors.",
+    "lines": [
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "18"
+      }
+    ],
+    "total": "810.00"
+  },
+  {
+    "external_id": "brightline-030",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 11x13 bedroom, 8 ft ceilings and repaint the bedroom walls (about 480 sq ft).",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "864"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1818.40"
+  },
+  {
+    "external_id": "brightline-031",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 12x14 bedroom, 8 ft ceilings.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "879.60"
+  },
+  {
+    "external_id": "brightline-032",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the nursery walls (about 384 sq ft). Also repaint the bedroom walls (about 304 sq ft), plus paint 3 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "688"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "3"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1632.80"
+  },
+  {
+    "external_id": "brightline-033",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Baseboards, roughly 180 linear ft and exterior siding, about 1600 sq ft.",
+    "lines": [
+      {
+        "code": "TRIM_LF",
+        "quantity": "180"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "1600"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "4950.00"
+  },
+  {
+    "external_id": "brightline-035",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Refinish 18 kitchen cabinet doors.",
+    "lines": [
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "18"
+      }
+    ],
+    "total": "810.00"
+  },
+  {
+    "external_id": "brightline-036",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 bedroom, 8 ft ceilings, repaint the dining room walls (about 384 sq ft), going from a dark red to off-white, refinish 30 kitchen cabinet doors. Also exterior siding, about 800 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "864"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "864"
+      },
+      {
+        "code": "CABINET_DOOR",
+        "quantity": "30"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "800"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "5975.00"
+  },
+  {
+    "external_id": "brightline-037",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the office walls (about 480 sq ft), do the office ceiling too (224 sq ft) and baseboards, roughly 90 linear ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "224"
+      },
+      {
+        "code": "TRIM_LF",
+        "quantity": "90"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1569.10"
+  },
+  {
+    "external_id": "brightline-038",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the office walls (about 480 sq ft). Also paint 4 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "4"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1258.00"
+  },
+  {
+    "external_id": "brightline-040",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 bedroom, 8 ft ceilings. Also going from a dark red to off-white.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1310.00"
+  },
+  {
+    "external_id": "brightline-041",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the dining room walls (about 352 sq ft); do the dining room ceiling too (120 sq ft). Also paint 2 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "120"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "2"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1059.20"
+  },
+  {
+    "external_id": "brightline-042",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the bedroom walls (about 304 sq ft); do the bedroom ceiling too (90 sq ft); repaint the living room walls (about 384 sq ft); going from a dark red to off-white, plus exterior siding, about 800 sq ft.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "688"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "90"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "688"
+      },
+      {
+        "code": "EXT_SIDING_SQFT",
+        "quantity": "800"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "4311.00"
+  },
+  {
+    "external_id": "brightline-043",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 12x14 nursery, 8 ft ceilings, going from a dark red to off-white, plus paint 8 interior doors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "416"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "8"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "1670.00"
+  },
+  {
+    "external_id": "brightline-045",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 14x16 office, 8 ft ceilings. Also do the office ceiling too (224 sq ft). Also paint 6 interior doors, plus need help picking colors.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "480"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "224"
+      },
+      {
+        "code": "DOOR",
+        "quantity": "6"
+      },
+      {
+        "code": "COLOR_CONSULT",
+        "quantity": "1"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1806.60"
+  },
+  {
+    "external_id": "brightline-046",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Repaint the nursery walls (about 352 sq ft).",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "761.20"
+  },
+  {
+    "external_id": "brightline-047",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 9x10 office, 8 ft ceilings. Also do the office ceiling too (90 sq ft), plus going from a dark red to off-white.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "304"
+      },
+      {
+        "code": "CEILING_SQFT",
+        "quantity": "90"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "304"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "996.00"
+  },
+  {
+    "external_id": "brightline-048",
+    "business": "brightline",
+    "trade": "painting",
+    "job_text": "Paint a 10x12 office, 8 ft ceilings, plus big color change, navy to white.",
+    "lines": [
+      {
+        "code": "INT_WALL_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "PRIMER_SQFT",
+        "quantity": "352"
+      },
+      {
+        "code": "PREP_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "990.00"
+  },
+  {
+    "external_id": "flowright-000",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 2 bathroom faucets. Also new 40 gal water heater.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "2"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "2"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "2184.00"
+  },
+  {
+    "external_id": "flowright-001",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install a garbage disposal and 1 clogged drain.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "754.00"
+  },
+  {
+    "external_id": "flowright-002",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Garbage disposal died, put in a new one. Also new 40 gal water heater, plus 2 running toilets, just replace them.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "2"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "6"
+      }
+    ],
+    "total": "2709.00"
+  },
+  {
+    "external_id": "flowright-003",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Swap out 1 toilet.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "464.00"
+  },
+  {
+    "external_id": "flowright-005",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 2 shutoff valves under the sinks. Also garbage disposal died, put in a new one.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "884.00"
+  },
+  {
+    "external_id": "flowright-006",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Kitchen and tub drains both slow.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "669.00"
+  },
+  {
+    "external_id": "flowright-007",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 2 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "509.00"
+  },
+  {
+    "external_id": "flowright-008",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "2 clogged drains.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "669.00"
+  },
+  {
+    "external_id": "flowright-010",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 1 bathroom faucet.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "389.00"
+  },
+  {
+    "external_id": "flowright-011",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 3 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "3"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "719.00"
+  },
+  {
+    "external_id": "flowright-012",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 1 bathroom faucet, replace 3 shutoff valves under the sinks. Also water heater is leaking, replace with a 40 gallon.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "3"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "7"
+      }
+    ],
+    "total": "2514.00"
+  },
+  {
+    "external_id": "flowright-013",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Garbage disposal died, put in a new one.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "464.00"
+  },
+  {
+    "external_id": "flowright-015",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install 1 new kitchen faucet, water heater is leaking, replace with a 40 gallon and swap out 1 toilet.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "2"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "2259.00"
+  },
+  {
+    "external_id": "flowright-016",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Swap out 1 toilet and garbage disposal died, put in a new one.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "839.00"
+  },
+  {
+    "external_id": "flowright-017",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 2 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "509.00"
+  },
+  {
+    "external_id": "flowright-018",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install 1 new kitchen faucet. Also replace 3 shutoff valves under the sinks and shower drain backing up.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "3"
+      },
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "1309.00"
+  },
+  {
+    "external_id": "flowright-020",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "2 clogged drains.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "669.00"
+  },
+  {
+    "external_id": "flowright-021",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Water heater is leaking, replace with a 40 gallon.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1584.00"
+  },
+  {
+    "external_id": "flowright-022",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "1 running toilet, just replace it.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "464.00"
+  },
+  {
+    "external_id": "flowright-023",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install a garbage disposal. Also replace 2 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "884.00"
+  },
+  {
+    "external_id": "flowright-025",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "New 40 gal water heater, plus 2 clogged drains.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "2164.00"
+  },
+  {
+    "external_id": "flowright-026",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 2 shutoff valves under the sinks, plus water heater is leaking, replace with a 40 gallon.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "5"
+      }
+    ],
+    "total": "2004.00"
+  },
+  {
+    "external_id": "flowright-027",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 1 bathroom faucet.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "389.00"
+  },
+  {
+    "external_id": "flowright-028",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 1 bathroom faucet and new 40 gal water heater.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1884.00"
+  },
+  {
+    "external_id": "flowright-030",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install a garbage disposal. Also swap out 1 toilet, plus replace 2 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1259.00"
+  },
+  {
+    "external_id": "flowright-031",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Water heater is leaking, replace with a 40 gallon.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1584.00"
+  },
+  {
+    "external_id": "flowright-032",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Garbage disposal died, put in a new one. Also replace 3 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "3"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1094.00"
+  },
+  {
+    "external_id": "flowright-033",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install 1 new kitchen faucet and 1 running toilet, just replace it.",
+    "lines": [
+      {
+        "code": "FAUCET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "2"
+      },
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "764.00"
+  },
+  {
+    "external_id": "flowright-035",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Swap out 2 toilets.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "2"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "839.00"
+  },
+  {
+    "external_id": "flowright-036",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 3 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "3"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "719.00"
+  },
+  {
+    "external_id": "flowright-037",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Kitchen and tub drains both slow.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "669.00"
+  },
+  {
+    "external_id": "flowright-038",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "1 running toilet, just replace it and water heater is leaking, replace with a 40 gallon.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "4"
+      }
+    ],
+    "total": "1959.00"
+  },
+  {
+    "external_id": "flowright-040",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "New 40 gal water heater.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1584.00"
+  },
+  {
+    "external_id": "flowright-041",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Kitchen and tub drains both slow. Also install a garbage disposal.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "2"
+      },
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1044.00"
+  },
+  {
+    "external_id": "flowright-042",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "New 40 gal water heater.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1584.00"
+  },
+  {
+    "external_id": "flowright-043",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "New 40 gal water heater.",
+    "lines": [
+      {
+        "code": "WATER_HEATER_40",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "1584.00"
+  },
+  {
+    "external_id": "flowright-045",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "1 running toilet, just replace it and replace 2 shutoff valves under the sinks.",
+    "lines": [
+      {
+        "code": "TOILET_INSTALL",
+        "quantity": "1"
+      },
+      {
+        "code": "PARTS_KIT",
+        "quantity": "1"
+      },
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "2"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "3"
+      }
+    ],
+    "total": "884.00"
+  },
+  {
+    "external_id": "flowright-046",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Replace 1 shutoff valve under the sinks. Also shower drain backing up.",
+    "lines": [
+      {
+        "code": "SHUTOFF_VALVE",
+        "quantity": "1"
+      },
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "2"
+      }
+    ],
+    "total": "589.00"
+  },
+  {
+    "external_id": "flowright-047",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Install a garbage disposal.",
+    "lines": [
+      {
+        "code": "GARBAGE_DISPOSAL",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "464.00"
+  },
+  {
+    "external_id": "flowright-048",
+    "business": "flowright",
+    "trade": "plumbing",
+    "job_text": "Shower drain backing up.",
+    "lines": [
+      {
+        "code": "DRAIN_CLEAR",
+        "quantity": "1"
+      },
+      {
+        "code": "TRIP_FEE",
+        "quantity": "1"
+      },
+      {
+        "code": "LABOR_HOUR",
+        "quantity": "1"
+      }
+    ],
+    "total": "379.00"
+  }
+]
