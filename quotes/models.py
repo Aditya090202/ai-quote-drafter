@@ -122,26 +122,28 @@ class QuoteLine(models.Model):
 
 
 class OutboxEvent(models.Model):
-    """Transactional outbox: written in the same DB transaction as the state change it describes.
+    """Transactional outbox, same shape as the order pipeline's `outbox` table.
 
-    A relay (not part of this project yet) publishes unpublished rows to a broker and sets
-    published_at. The row id doubles as the event_id consumers use for idempotency.
+    Written in the same DB transaction as the state change it describes. A relay (stretch goal)
+    publishes rows where sent_at IS NULL to `topic` with `key`, then sets sent_at. `id` is the
+    envelope's event_id, which consumers use for idempotency (processed_events in the pipeline).
     """
 
-    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
-    aggregate_type = models.CharField(max_length=64)
-    aggregate_id = models.CharField(max_length=64)
-    event_type = models.CharField(max_length=64)
-    payload = models.JSONField()
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)  # = event_id
+    topic = models.CharField(max_length=128)  # e.g. "quotes.accepted"
+    key = models.CharField(max_length=128)  # partition key, e.g. business id
+    event_type = models.CharField(max_length=64)  # e.g. "quote.accepted"
+    aggregate_id = models.CharField(max_length=64)  # quote id, for lookups and tests
+    payload = models.JSONField()  # the full envelope: {event_id, type, occurred_at, data}
     created_at = models.DateTimeField(auto_now_add=True)
-    published_at = models.DateTimeField(null=True, blank=True)
+    sent_at = models.DateTimeField(null=True, blank=True)
 
     class Meta:
         ordering = ["created_at"]
         indexes = [
             models.Index(
                 fields=["created_at"],
-                name="outbox_unpublished_idx",
-                condition=models.Q(published_at__isnull=True),
+                name="outbox_unsent_idx",
+                condition=models.Q(sent_at__isnull=True),
             )
         ]

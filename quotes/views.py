@@ -9,5 +9,4 @@ def healthz(request):
     return JsonResponse({"status": "ok", "pgvector": row[0] if row else None})
 
 
-# TODO(you): DRF views for POST /api/quotes/draft, PATCH /api/quotes/<id>,
-# POST /api/quotes/<id>/accept, plus the HTMX page.
+# TODO(D3-1) the HTMX page views (index, draft partial, edit, accept). They call quotes/services.py.

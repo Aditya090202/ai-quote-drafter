@@ -41,4 +41,4 @@ class QuoteAdmin(admin.ModelAdmin):
 
 @admin.register(OutboxEvent)
 class OutboxEventAdmin(admin.ModelAdmin):
-    list_display = ["id", "event_type", "aggregate_id", "created_at", "published_at"]
+    list_display = ["id", "event_type", "topic", "aggregate_id", "created_at", "sent_at"]
